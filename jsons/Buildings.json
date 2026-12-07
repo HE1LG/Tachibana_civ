@@ -1,0 +1,24 @@
+[
+  {
+    "name": "Tachibana Castle",
+    "replaces": "Castle",
+    "uniqueTo": "Tachibana Clan",
+    "cost": 120,
+    "maintenance": 1,
+    "cityStrength": 9,
+    "cityHealth": 50,
+    "culture": 2,
+    "xpForNewUnits": 15,
+    "hurryCostModifier": 25,
+    "requiredBuilding": "Walls",
+    "requiredTech": "Chivalry",
+    "uniques": [
+      "[+25]% Production when constructing [Military] units [in this city]"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Modeled on Tachibanayama Castle, the mountain stronghold of the Tachibana in Kyushu. A stronger Castle that also trains battle-ready units and boosts military production."
+      }
+    ]
+  }
+]
