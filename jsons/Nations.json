@@ -1,0 +1,200 @@
+[
+  {
+    "name": "Tachibana Clan",
+    "leaderName": "Tachibana Ginchiyo",
+    "adjective": [
+      "Tachibana"
+    ],
+    "outerColor": [
+      34,
+      85,
+      51
+    ],
+    "innerColor": [
+      255,
+      153,
+      0
+    ],
+    "startBias": [
+      "Coast"
+    ],
+    "preferredVictoryType": "Domination",
+    "uniqueName": "Castle of Kyushu",
+    "uniques": [
+      "[+25]% Strength <for [Military] units> <when defending>",
+      "Units ignore terrain costs when moving into any tile with Hills",
+      "[+1] Movement <for [Mounted] units>",
+      "Heals [10] damage if it kills a unit",
+      "[Great General] is earned [+50]% faster",
+      "[+15]% Production when constructing [Military] units [in all cities]",
+      "New [Military] units start with [15] XP [in all cities]",
+      "[+20]% Strength for cities",
+      "[+25]% City Strength from defensive buildings",
+      "[+2 Gold, +2 Production] [in capital]",
+      "Starts with [Agriculture]",
+      "Starts with [Pottery]",
+      "Starts with [Animal Husbandry]",
+      "Starts with [Archery]",
+      "Starts with [Mining]",
+      "Starts with [Sailing]",
+      "Starts with [Calendar]",
+      "Starts with [Writing]",
+      "Starts with [Trapping]",
+      "Starts with [The Wheel]",
+      "Starts with [Masonry]",
+      "Starts with [Bronze Working]",
+      "Starts with [Optics]",
+      "Starts with [Horseback Riding]",
+      "Starts with [Mathematics]",
+      "Starts with [Construction]",
+      "Starts with [Philosophy]",
+      "Starts with [Currency]",
+      "Starts with [Engineering]",
+      "Starts with [Iron Working]",
+      "Starts with [Theology]",
+      "Starts with [Civil Service]",
+      "Starts with [Guilds]",
+      "Starts with [Metal Casting]",
+      "Starts with [Compass]",
+      "Starts with [Chivalry]",
+      "Starts with [Steel]",
+      "Starts with [Machinery]",
+      "Starts with [Physics]"
+    ],
+    "uniqueText": "Daughter of the Tachibana: +25% strength when defending, units heal 10 HP per kill, ignore hill costs, mounted +1 movement, Great Generals 50% faster, +15% military production, new units start with 15 XP, cities 20% stronger, defensive buildings 25% stronger, capital +2 Gold and +2 Production. Starts with the techs for all medieval Tachibana units.",
+    "startIntroPart1": "Lady Ginchiyo, lord of Tachibana Castle, you took the clan's banner while still a child, and the samurai of Kyushu follow no one else.",
+    "startIntroPart2": "Hold the castle, honor your retainers, and let the orange blossom crest be known across all the lands.",
+    "introduction": "I am Tachibana Ginchiyo, head of the Tachibana. Speak plainly, and speak with respect.",
+    "neutralHello": "Welcome to Tachibana lands. State your business.",
+    "hateHello": "You test the patience of the Tachibana. That is unwise.",
+    "tradeRequest": "The Tachibana will trade fairly. Will you do the same?",
+    "declaringWar": "The Tachibana have borne enough. Prepare yourself.",
+    "attacked": "You strike at my castle? You will regret this.",
+    "defeated": "The castle has fallen... but the Tachibana name will not.",
+    "cities": [
+      "Tachibanayama",
+      "Yanagawa",
+      "Dazaifu",
+      "Hakata",
+      "Kurume",
+      "Kokura",
+      "Munakata",
+      "Itoshima",
+      "Omuta",
+      "Miike",
+      "Hita",
+      "Saga",
+      "Tosu",
+      "Nogata",
+      "Chikugo",
+      "Okawa",
+      "Kasuya",
+      "Shingu",
+      "Kasuga",
+      "Ogori"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Tachibana Ginchiyo (1569-1602) became head of the Tachibana clan of Kyushu while still a child, and is remembered as one of the few women to lead a samurai house. Her clan held the mountain castle of Tachibanayama and was known for loyalty and discipline."
+      }
+    ]
+  },
+  {
+    "name": "Tachibana Warband",
+    "leaderName": "Tachibana Muneshige",
+    "adjective": [
+      "Tachibana"
+    ],
+    "outerColor": [
+      20,
+      40,
+      90
+    ],
+    "innerColor": [
+      255,
+      153,
+      0
+    ],
+    "startBias": [
+      "Hills"
+    ],
+    "preferredVictoryType": "Domination",
+    "uniqueName": "Saikoku Muso",
+    "uniques": [
+      "[+25]% Strength <for [Military] units> <when attacking>",
+      "Heals [10] damage if it kills a unit",
+      "Units ignore terrain costs when moving into any tile with Hills",
+      "[+1] Movement <for [Mounted] units>",
+      "[Great General] is earned [+50]% faster",
+      "[+15]% Production when constructing [Military] units [in all cities]",
+      "New [Military] units start with [15] XP [in all cities]",
+      "[+2 Gold, +2 Production] [in capital]",
+      "Starts with [Agriculture]",
+      "Starts with [Pottery]",
+      "Starts with [Animal Husbandry]",
+      "Starts with [Archery]",
+      "Starts with [Mining]",
+      "Starts with [Sailing]",
+      "Starts with [Calendar]",
+      "Starts with [Writing]",
+      "Starts with [Trapping]",
+      "Starts with [The Wheel]",
+      "Starts with [Masonry]",
+      "Starts with [Bronze Working]",
+      "Starts with [Optics]",
+      "Starts with [Horseback Riding]",
+      "Starts with [Mathematics]",
+      "Starts with [Construction]",
+      "Starts with [Philosophy]",
+      "Starts with [Currency]",
+      "Starts with [Engineering]",
+      "Starts with [Iron Working]",
+      "Starts with [Theology]",
+      "Starts with [Civil Service]",
+      "Starts with [Guilds]",
+      "Starts with [Metal Casting]",
+      "Starts with [Compass]",
+      "Starts with [Chivalry]",
+      "Starts with [Steel]",
+      "Starts with [Machinery]",
+      "Starts with [Physics]"
+    ],
+    "uniqueText": "Unrivaled in the West: +25% strength when attacking, units heal 10 HP per kill, ignore hill costs, mounted +1 movement, Great Generals 50% faster, +15% military production, new units start with 15 XP, capital +2 Gold and +2 Production.",
+    "startIntroPart1": "Lord Muneshige, the Tachibana look to you to lead them. Hideyoshi himself called you the best in the West.",
+    "startIntroPart2": "Strike first, strike hard, and let none doubt the Tachibana name.",
+    "introduction": "I am Tachibana Muneshige. Those who have met me on the field remember it.",
+    "neutralHello": "Speak. I am listening.",
+    "hateHello": "You dare to stand before me?",
+    "tradeRequest": "A fair trade between warriors. Do you accept?",
+    "declaringWar": "The Tachibana ride. Prepare for battle.",
+    "attacked": "A challenge! Very well, I will answer it.",
+    "defeated": "Defeated... yet we fought with honor.",
+    "cities": [
+      "Yanagawa",
+      "Tachibanayama",
+      "Hakata",
+      "Kurume",
+      "Hita",
+      "Saga",
+      "Kokura",
+      "Dazaifu",
+      "Omuta",
+      "Miike",
+      "Tosu",
+      "Nogata",
+      "Chikugo",
+      "Okawa",
+      "Munakata",
+      "Itoshima",
+      "Kasuya",
+      "Shingu",
+      "Kasuga",
+      "Ogori"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Tachibana Muneshige (1567-1642), nicknamed 'Saikoku Muso', the unrivaled warrior of the West, was adopted into the Tachibana and married Ginchiyo. He later ruled Yanagawa in Kyushu. This civ shares the clan's bonuses but plays on the attack. Its unique units and building belong to the Tachibana Clan entry."
+      }
+    ]
+  }
+]
