@@ -1,0 +1,27 @@
+[
+  {
+    "name": "[Shinobi] ability",
+    "uniques": [
+      "No movement cost to pillage",
+      "[+50]% Yield from pillaging tiles",
+      "May heal outside of friendly territory"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Shinobi raid without slowing down and can heal even in hostile land."
+      }
+    ]
+  },
+  {
+    "name": "[Tachibana Bushi] ability",
+    "uniques": [
+      "[Great General] is earned [+50]% faster",
+      "[+20]% XP gained from combat"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Tachibana retainers learn fast and breed great commanders."
+      }
+    ]
+  }
+]
