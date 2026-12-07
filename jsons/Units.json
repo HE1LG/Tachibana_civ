@@ -1,0 +1,209 @@
+[
+  {
+    "name": "Shinobi",
+    "unitType": "Scout",
+    "uniqueTo": "Tachibana Clan",
+    "replaces": "Scout",
+    "movement": 3,
+    "strength": 8,
+    "cost": 45,
+    "obsoleteTech": "Scientific Theory",
+    "uniques": [
+      "Can move after attacking",
+      "[+1] Sight"
+    ],
+    "promotions": [
+      "Ignore terrain cost",
+      "[Shinobi] ability"
+    ],
+    "attackSound": "nonmetalhit",
+    "civilopediaText": [
+      {
+        "text": "Spies and scouts of the Sengoku era. Shinobi slip through any terrain, raid enemy land without losing movement, and can recover outside friendly borders."
+      }
+    ]
+  },
+  {
+    "name": "Ashigaru Spearman",
+    "unitType": "Sword",
+    "uniqueTo": "Tachibana Clan",
+    "replaces": "Pikeman",
+    "movement": 2,
+    "strength": 16,
+    "cost": 75,
+    "requiredTech": "Civil Service",
+    "obsoleteTech": "Gunpowder",
+    "upgradesTo": "Lancer",
+    "uniques": [
+      "[+50]% Strength <vs [Mounted] units>"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "Ashigaru were the common foot soldiers of Sengoku Japan, fighting in disciplined spear lines. Strong against cavalry and cheap to raise."
+      }
+    ]
+  },
+  {
+    "name": "Yabusame Rider",
+    "unitType": "Archery",
+    "uniqueTo": "Tachibana Clan",
+    "replaces": "Knight",
+    "movement": 4,
+    "strength": 16,
+    "rangedStrength": 20,
+    "cost": 120,
+    "requiredTech": "Chivalry",
+    "requiredResource": "Horses",
+    "obsoleteTech": "Military Science",
+    "upgradesTo": "Cavalry",
+    "uniques": [
+      "Can move after attacking",
+      "No defensive terrain bonus"
+    ],
+    "attackSound": "arrow",
+    "civilopediaText": [
+      {
+        "text": "Mounted archers trained in yabusame, the Japanese art of shooting from horseback. Fast, and able to strike and ride on."
+      }
+    ]
+  },
+  {
+    "name": "Tachibana Bushi",
+    "unitType": "Sword",
+    "uniqueTo": "Tachibana Clan",
+    "replaces": "Longswordsman",
+    "movement": 2,
+    "strength": 21,
+    "cost": 120,
+    "requiredTech": "Steel",
+    "requiredResource": "Iron",
+    "obsoleteTech": "Gunpowder",
+    "upgradesTo": "Musketman",
+    "promotions": [
+      "Shock I",
+      "[Tachibana Bushi] ability"
+    ],
+    "attackSound": "metalhit",
+    "civilopediaText": [
+      {
+        "text": "Elite sword-bearing retainers of the Tachibana. Fierce in the charge, and their victories feed the rise of great commanders."
+      }
+    ]
+  },
+  {
+    "name": "Atakebune",
+    "unitType": "Ranged Water",
+    "uniqueTo": "Tachibana Clan",
+    "replaces": "Galleass",
+    "movement": 3,
+    "strength": 18,
+    "rangedStrength": 18,
+    "cost": 100,
+    "requiredTech": "Compass",
+    "obsoleteTech": "Navigation",
+    "upgradesTo": "Frigate",
+    "uniques": [
+      "Cannot enter ocean tiles"
+    ],
+    "attackSound": "arrow",
+    "civilopediaText": [
+      {
+        "text": "A large armored Sengoku warship, built as a floating fortress for coastal and river fighting."
+      }
+    ]
+  },
+  {
+    "name": "Tanegashima Ashigaru",
+    "unitType": "Gunpowder",
+    "uniqueTo": "Tachibana Clan",
+    "replaces": "Musketman",
+    "movement": 2,
+    "strength": 26,
+    "cost": 150,
+    "requiredTech": "Gunpowder",
+    "obsoleteTech": "Rifling",
+    "upgradesTo": "Rifleman",
+    "attackSound": "shot",
+    "civilopediaText": [
+      {
+        "text": "Matchlock gunners. The tanegashima, named for the island where the Portuguese arrived in 1543, changed Japanese warfare within a generation."
+      }
+    ]
+  },
+  {
+    "name": "Tachibana Muneshige",
+    "unitType": "Mounted",
+    "uniqueTo": "Tachibana Clan",
+    "replaces": "Chariot Archer",
+    "movement": 5,
+    "strength": 40,
+    "cost": 400,
+    "requiredTech": "Chivalry",
+    "uniques": [
+      "Limited to [1] per Civilization",
+      "Can move after attacking",
+      "No defensive terrain bonus",
+      "[+25]% Strength <when attacking>",
+      "[+1] Sight"
+    ],
+    "promotions": [
+      "Shock I",
+      "Shock II",
+      "Great Generals II"
+    ],
+    "attackSound": "horse",
+    "civilopediaText": [
+      {
+        "text": "Tachibana Muneshige, known as 'Saikoku Muso', the unrivaled warrior of the West, and husband of Ginchiyo. A single unforgettable commander: you may only ever have one."
+      }
+    ]
+  },
+  {
+    "name": "Yumi Ashigaru",
+    "unitType": "Archery",
+    "uniqueTo": "Tachibana Clan",
+    "replaces": "Crossbowman",
+    "movement": 2,
+    "strength": 13,
+    "rangedStrength": 20,
+    "cost": 110,
+    "requiredTech": "Machinery",
+    "obsoleteTech": "Industrialization",
+    "upgradesTo": "Gatling Gun",
+    "promotions": [
+      "Accuracy I"
+    ],
+    "attackSound": "arrow",
+    "civilopediaText": [
+      {
+        "text": "Foot archers armed with the tall asymmetrical yumi bow, a mainstay of Japanese armies long after guns arrived."
+      }
+    ]
+  },
+  {
+    "name": "Ozutsu",
+    "unitType": "Siege",
+    "uniqueTo": "Tachibana Clan",
+    "replaces": "Trebuchet",
+    "movement": 2,
+    "strength": 12,
+    "rangedStrength": 18,
+    "cost": 120,
+    "requiredTech": "Physics",
+    "obsoleteTech": "Chemistry",
+    "upgradesTo": "Cannon",
+    "uniques": [
+      "[+200]% Strength <vs cities> <when attacking>",
+      "No defensive terrain bonus",
+      "Must set up to ranged attack",
+      "[-1] Sight"
+    ],
+    "attackSound": "throw",
+    "civilopediaText": [
+      {
+        "text": "The ozutsu, or 'great tube', was an early Japanese cannon, used to batter castle walls."
+      }
+    ]
+  }
+]
